@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "id": 1, "email": "admin@company.com", "password": "admin123", "role": "admin" }
+  ],
+  "products": [
+    { "id": 1, "name": "Laptop", "category": "Electronics", "stock": 10, "price": 800 },
+    { "id": 2, "name": "Chair", "category": "Furniture", "stock": 25, "price": 50 }
+  ],
+  "sales": [
+    { "id": 1, "product": "Laptop", "quantity": 2, "total": 1600, "date": "2025-08-27" }
+  ]
+}
